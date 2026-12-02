@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>お問い合わせ</title>
+</head>
+<body>
+  <h1>お問い合わせ</h1>
+
+  <form>
+    <p>
+      <label for="name">お名前（必須）</label><br>
+      <input type="text" id="name" name="name" placeholder="例：山田 太郎" required>
+    </p>
+
+    <p>
+      <label for="email">メールアドレス（必須）</label><br>
+      <input type="email" id="email" name="email" placeholder="例：taro@example.com" required>
+    </p>
+
+    <p>
+      お問い合わせ種別<br>
+      <input type="radio" id="type-question" name="type" value="question" checked>
+      <label for="type-question">ご質問</label>
+      <input type="radio" id="type-request" name="type" value="request">
+      <label for="type-request">ご要望</label>
+    </p>
+
+    <p>
+      希望連絡方法<br>
+      <input type="checkbox" id="contact-email" name="contact" value="email">
+      <label for="contact-email">メール</label>
+      <input type="checkbox" id="contact-phone" name="contact" value="phone">
+      <label for="contact-phone">電話</label>
+    </p>
+
+    <p>
+      <label for="pref">都道府県</label><br>
+      <select id="pref" name="pref">
+        <option value="">選択してください</option>
+        <option value="tokyo">東京都</option>
+        <option value="aichi">愛知県</option>
+        <option value="osaka">大阪府</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="message">お問い合わせ内容</label><br>
+      <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    </p>
+
+    <button type="submit">送信する</button>
+  </form>
+</body>
+</html>
